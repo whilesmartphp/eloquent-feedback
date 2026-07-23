@@ -3,6 +3,7 @@
     "description": "Customer feedback, reviews and testimonials for Laravel: a triage and sentiment layer over eloquent-forms.",
     "type": "library",
     "license": "MIT",
+    "version": "0.1.0",
     "authors": [
         { "name": "Whilesmart Team" }
     ],
